@@ -27,7 +27,7 @@ export function FinalCta() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-signal opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-signal" />
             </span>
-            Now live · early-access pricing
+            Early access is open · free to start
           </span>
 
           <h2 className="mt-6 text-balance text-4xl font-medium tracking-tight text-bone sm:text-5xl lg:text-6xl">

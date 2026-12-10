@@ -28,7 +28,7 @@ export function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-signal opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-signal" />
             </span>
-            Coming soon · join the early access list
+            Early access is open · free to start
           </span>
 
           <h1 className="mt-6 text-balance text-[44px] font-medium leading-[1.05] tracking-tight sm:text-6xl lg:text-[78px]">

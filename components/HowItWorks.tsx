@@ -71,7 +71,6 @@ export function HowItWorks() {
                     <div className="absolute inset-0 grid-bg-fine opacity-50" />
                     <div className="absolute inset-x-0 bottom-0 p-5">
                       <div className="font-mono text-[11px] uppercase tracking-widest text-quiet">{step.title}</div>
-                      <div className="mt-1 text-sm text-mute">[placeholder: see PRD note for ${step.n}]</div>
                     </div>
                     <div className="absolute inset-0 bg-gradient-to-tr from-violet/5 via-transparent to-signal/5" />
                   </div>

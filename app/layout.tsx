@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "MAGAS7 · Marketing Agents",
-    description: "The agentic OS for marketing teams. Coming soon.",
+    description: "The agentic OS for marketing teams. Early access is open.",
     images: ["/og.png"],
   },
   icons: {

@@ -30,7 +30,7 @@ const TIERS = [
       "Slack + email integrations",
       "Priority support",
     ],
-    cta: "Get Studio",
+    cta: "Join early access",
     accent: true,
   },
   {
@@ -55,7 +55,7 @@ export function PricingTease() {
       id="pricing"
       eyebrow="Pricing"
       title={<>Early-access pricing, <span className="gradient-text-brand">locked for life.</span></>}
-      subtitle="Final pricing lands at launch. Anyone on the waitlist before then keeps these rates forever."
+      subtitle="Early access is free. Paid plans open at launch, and anyone who joins before then keeps these rates forever."
     >
       <div className="mt-14 grid grid-cols-1 gap-4 lg:grid-cols-3">
         {TIERS.map((tier, i) => (
