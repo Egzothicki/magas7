@@ -22,7 +22,7 @@ export function Header() {
       initial={{ y: -20, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5, ease: "easeOut" }}
-      className="absolute inset-x-0 top-0 z-50 bg-transparent"
+      className="absolute inset-x-0 top-[var(--magicads-top-banner-height,0px)] z-50 bg-transparent"
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8">
         <a href="/" className="flex items-center" aria-label="MAGAS7 home">
