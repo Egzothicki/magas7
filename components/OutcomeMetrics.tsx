@@ -48,7 +48,7 @@ export function OutcomeMetrics() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.4, delay: i * 0.06 }}
-              className="group relative overflow-hidden rounded-2xl border border-edge bg-surface/60 p-6 backdrop-blur-sm transition-colors hover:border-edge-2"
+              className="spot group relative overflow-hidden rounded-2xl border border-edge bg-surface/60 p-6 backdrop-blur-sm transition-colors hover:border-edge-2"
             >
               <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-edge-2 to-transparent" />
               <div className={`inline-flex size-10 items-center justify-center rounded-xl border border-edge bg-void/60 ${m.tone}`}>

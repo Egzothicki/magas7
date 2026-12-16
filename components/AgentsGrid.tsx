@@ -92,7 +92,7 @@ export function AgentsGrid() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.45, delay: (i % 3) * 0.05 }}
-              className={`group relative overflow-hidden rounded-2xl border border-edge bg-surface/60 p-6 backdrop-blur-sm transition-all hover:border-edge-2 hover:bg-surface ${isWide ? "lg:col-span-3" : ""}`}
+              className={`spot group relative overflow-hidden rounded-2xl border border-edge bg-surface/60 p-6 backdrop-blur-sm transition-all hover:border-edge-2 hover:bg-surface ${isWide ? "lg:col-span-3" : ""}`}
             >
               <div className={`pointer-events-none absolute -right-16 -top-16 size-56 rounded-full ${ac.bg} blur-3xl opacity-50 transition-opacity group-hover:opacity-90`} />
               <div className="relative">
