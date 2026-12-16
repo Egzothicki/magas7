@@ -32,7 +32,7 @@ const FAQS = [
   },
   {
     q: "When does it ship?",
-    a: "Early-access cohort is forming now. Waitlist gets first invites + locked-in early pricing. Public download follows shortly after.",
+    a: "Early access is open now and free to start. Anyone who joins before paid plans launch keeps the early-access rates.",
   },
 ];
 
@@ -44,7 +44,7 @@ export function Faq() {
       id="faq"
       eyebrow="FAQ"
       title="Questions everyone asks."
-      subtitle="If yours isn't here, ask us on the waitlist form. We read every one."
+      subtitle={<>If yours isn&apos;t here, write to <a href="mailto:hello@magas7.com" className="text-bone underline decoration-edge-2 underline-offset-4 hover:decoration-signal">hello@magas7.com</a>. We read every one.</>}
     >
       <div className="mx-auto mt-12 max-w-3xl">
         {FAQS.map((item, i) => {
