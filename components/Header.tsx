@@ -25,7 +25,7 @@ export function Header() {
       className="absolute inset-x-0 top-[var(--magicads-top-banner-height,0px)] z-50 bg-transparent"
     >
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 lg:px-8">
-        <a href="/" className="flex items-center" aria-label="MAGAS7 home">
+        <a href="/" className="-my-2 flex items-center py-2" aria-label="MAGAS7 home">
           <Logo className="text-base" />
         </a>
 
