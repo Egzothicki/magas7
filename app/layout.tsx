@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     title: "MAGAS7 · Marketing Agents",
     description:
       "Spin up agents that research, write, design, schedule, post, and analyze. The agentic OS for marketing.",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "MAGAS7 · Marketing Agents" }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "MAGAS7 · Marketing Agents" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "MAGAS7 · Marketing Agents",
     description: "The agentic OS for marketing teams. Early access is open.",
-    images: ["/og.png"],
+    images: ["/og.jpg"],
   },
   icons: {
     icon: [
