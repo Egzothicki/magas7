@@ -5,6 +5,7 @@ const SITE_URL = "https://magas7.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  alternates: { canonical: "/" },
   title: {
     default: "MAGAS7 · Marketing Agents. The agentic OS for marketing teams.",
     template: "%s · MAGAS7",
