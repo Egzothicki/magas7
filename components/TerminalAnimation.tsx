@@ -106,15 +106,15 @@ export function TerminalAnimation() {
           <Circle className="size-3 fill-[#febc2e] text-[#febc2e]" />
           <Circle className="size-3 fill-[#28c840] text-[#28c840]" />
         </div>
-        <div className="flex items-center gap-2 text-[11px] font-mono text-mute">
-          <span className="size-1.5 rounded-full bg-signal animate-pulse-glow" />
-          magas7 · session #ad8a2 · 7 agents online
+        <div className="flex min-w-0 items-center gap-2 whitespace-nowrap font-mono text-[11px] text-mute">
+          <span className="size-1.5 shrink-0 rounded-full bg-signal animate-pulse-glow" />
+          magas7<span className="hidden sm:inline"> · session #ad8a2</span> · 7 agents online
         </div>
-        <div className="w-12" />
+        <div className="hidden w-12 sm:block" />
       </div>
 
       {/* Terminal body */}
-      <div className="grid-bg-fine relative min-h-[440px] px-5 py-5 font-mono text-[13.5px] leading-relaxed sm:px-7 sm:py-6 sm:text-sm">
+      <div className="grid-bg-fine relative min-h-[420px] px-4 py-5 font-mono text-[12.5px] leading-relaxed sm:min-h-[440px] sm:px-7 sm:py-6 sm:text-sm">
         {visibleSteps.map((step, i) => (
           <Line
             key={`${loopKey}-${i}`}

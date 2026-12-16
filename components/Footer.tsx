@@ -3,42 +3,38 @@ import { Logo } from "./Logo";
 export function Footer() {
   return (
     <footer className="relative border-t border-edge/80 bg-void/80">
-      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-5 py-14 sm:grid-cols-4 lg:px-8">
-        <div className="col-span-2 sm:col-span-1">
+      <div className="mx-auto grid max-w-7xl grid-cols-2 gap-x-8 gap-y-10 px-5 py-14 sm:grid-cols-4 lg:px-8 lg:py-16">
+        <div className="col-span-2">
           <Logo className="text-base" />
-          <p className="mt-4 max-w-xs text-sm text-mute">
+          <p className="mt-4 max-w-xs text-sm leading-relaxed text-mute">
             Marketing Agents. The agentic OS for marketing teams.
           </p>
-          <p className="mt-3 text-xs text-quiet">© {new Date().getFullYear()} MAGAS7. All rights reserved.</p>
+          <a
+            href="https://app.magas7.com/login"
+            className="mt-6 inline-flex items-center gap-2 rounded-full bg-signal px-4 py-2 text-sm font-medium text-void transition-transform hover:scale-[1.02]"
+          >
+            Start free
+          </a>
+          <p className="mt-6 text-xs text-quiet">© {new Date().getFullYear()} MAGAS7. All rights reserved.</p>
         </div>
 
         <FooterCol
           title="Product"
           links={[
-            { href: "#agents", label: "The 7 agents" },
-            { href: "#tools", label: "Toolset" },
-            { href: "#how", label: "How it works" },
-            { href: "#pricing", label: "Pricing" },
-            { href: "#download", label: "Download (soon)" },
+            { href: "/#agents", label: "The 7 agents" },
+            { href: "/ads", label: "Ad Engine" },
+            { href: "/#tools", label: "Toolset" },
+            { href: "/#how", label: "How it works" },
+            { href: "/#pricing", label: "Pricing" },
           ]}
         />
 
         <FooterCol
           title="Company"
           links={[
-            { href: "#vision", label: "Vision" },
-            { href: "#waitlist", label: "Waitlist" },
-            { href: "#faq", label: "FAQ" },
+            { href: "/#faq", label: "FAQ" },
             { href: "mailto:hello@magas7.com", label: "Contact" },
-          ]}
-        />
-
-        <FooterCol
-          title="Legal"
-          links={[
-            { href: "#privacy", label: "Privacy" },
-            { href: "#terms", label: "Terms" },
-            { href: "#security", label: "Security" },
+            { href: "https://app.magas7.com/login", label: "Sign in" },
           ]}
         />
       </div>
@@ -54,10 +50,10 @@ function FooterCol({ title, links }: { title: string; links: { href: string; lab
   return (
     <div>
       <div className="mb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-quiet">{title}</div>
-      <ul className="space-y-2">
+      <ul className="space-y-2.5">
         {links.map((l) => (
-          <li key={l.href}>
-            <a href={l.href} className="text-sm text-ash transition-colors hover:text-bone">
+          <li key={l.label}>
+            <a href={l.href} className="inline-block py-0.5 text-sm text-ash transition-colors hover:text-bone">
               {l.label}
             </a>
           </li>

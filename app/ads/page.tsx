@@ -6,7 +6,8 @@ import { AdIntel } from "./AdIntel";
 import { Wand2, LayoutGrid, Users, Gauge, BarChart3, Rocket } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Ad Engine · MAGAS7",
+  title: "Ad Engine: spy on competitor ads",
+  alternates: { canonical: "/ads" },
   description:
     "Your AI ad team. Spy on every competitor's ads, find the winning angles, and (soon) generate, launch, and scale campaigns across Meta, TikTok & Google.",
 };
@@ -70,10 +71,10 @@ export default function AdsPage() {
               Want early access to the ad engine as each tool ships?
             </p>
             <a
-              href="/#waitlist"
+              href="https://app.magas7.com/login"
               className="inline-flex items-center gap-2 rounded-full bg-signal px-5 py-2.5 text-sm font-medium text-void transition-transform hover:scale-[1.02]"
             >
-              Join the waitlist
+              Get early access
             </a>
           </div>
         </Section>

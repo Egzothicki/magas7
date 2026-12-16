@@ -19,7 +19,7 @@ export function InterfacePreview() {
         className="relative mx-auto mt-14 max-w-6xl"
       >
         {/* Glow halo */}
-        <div className="pointer-events-none absolute -inset-x-10 -inset-y-12 -z-10 rounded-[40px] bg-gradient-to-br from-violet/15 via-signal/5 to-cyan/15 blur-3xl" />
+        <div className="pointer-events-none absolute -inset-y-12 inset-x-0 -z-10 sm:-inset-x-10 rounded-[40px] bg-gradient-to-br from-violet/15 via-signal/5 to-cyan/15 blur-3xl" />
 
         <div className="overflow-hidden rounded-2xl border border-edge bg-surface/80 shadow-2xl backdrop-blur-xl">
           {/* Chrome */}
@@ -29,8 +29,8 @@ export function InterfacePreview() {
               <span className="size-3 rounded-full bg-[#febc2e]" />
               <span className="size-3 rounded-full bg-[#28c840]" />
             </div>
-            <div className="font-mono text-[11px] text-mute">magas7 · workspace · acme-marketing</div>
-            <div className="w-12" />
+            <div className="truncate whitespace-nowrap px-2 font-mono text-[11px] text-mute">magas7<span className="hidden sm:inline"> · workspace</span> · acme-marketing</div>
+            <div className="hidden w-12 sm:block" />
           </div>
 
           {/* App grid */}

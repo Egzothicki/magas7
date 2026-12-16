@@ -65,7 +65,7 @@ export function Hero() {
             </a>
           </motion.div>
 
-          <p className="mt-5 text-sm text-quiet">
+          <p className="mt-5 text-balance text-sm text-quiet">
             macOS · Windows · Linux · runs locally, talks to your stack
           </p>
         </motion.div>
