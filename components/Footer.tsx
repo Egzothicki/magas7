@@ -23,6 +23,7 @@ export function Footer() {
           links={[
             { href: "/#agents", label: "The 7 agents" },
             { href: "/ads", label: "Ad Engine" },
+            { href: "/dreamscribe", label: "Dreamscribe" },
             { href: "/#tools", label: "Toolset" },
             { href: "/#how", label: "How it works" },
             { href: "/#pricing", label: "Pricing" },
